@@ -13,9 +13,10 @@ import ClimateReportView from './components/ClimateReportView';
 import LiveDashboard from './components/LiveDashboard';
 import StateLeaderboard from './components/StateLeaderboard';
 import { Globe, RefreshCw, BarChart2, Activity, FileText } from 'lucide-react';
+import config from './config';
 import './index.css';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = config.API_BASE_URL;
 
 function App() {
   const [heatmapData, setHeatmapData] = useState(null);
